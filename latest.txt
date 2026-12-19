@@ -1,6 +1,6 @@
-version=0.7.0
-build=10
-url=https://raw.githubusercontent.com/dennisrolea/lightroom-batch-remove-releases/main/BatchRemove-0.7.0.zip
-sha256=ee63d270639f7017f1b99c0f13c05d3f1dc071819e3e0dd5c33464e5203cef5f
+version=0.7.1
+build=11
+url=https://raw.githubusercontent.com/dennisrolea/lightroom-batch-remove-releases/main/BatchRemove-0.7.1.zip
+sha256=37b4a97f4541406d38274d9ac0e3acd3f5afc7ca463054bce0afa678e314aafc
 minLightroom=15.6
-notes=First version with automatic updates: Batch Remove now checks for new versions and installs them on your OK.
+notes=Fixes: spots painted while marking a batch-added photo are converted; Show Queue is current while marking; more reliable updates.
