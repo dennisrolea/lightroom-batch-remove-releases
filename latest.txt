@@ -1,6 +1,6 @@
-version=0.7.2
-build=12
-url=https://raw.githubusercontent.com/dennisrolea/lightroom-batch-remove-releases/main/BatchRemove-0.7.2.zip
-sha256=f052c49ad07dbfa7e8bca460abe0e2140027b8bc052a007451a17ea15484d869
+version=0.7.3
+build=13
+url=https://raw.githubusercontent.com/dennisrolea/lightroom-batch-remove-releases/main/BatchRemove-0.7.3.zip
+sha256=f1e2a5209e2b6c10731f1d0e161bbed276db4f5fff93118c5672c013063c3e98
 minLightroom=15.6
-notes=New: the Batch Remove window is back (Plug-in Extras > Show Window) and the activity bar shows live status. Settings text no longer cut off.
+notes=The Batch Remove window gets proper margins and a more compact queue list.
