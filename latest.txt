@@ -1,6 +1,6 @@
-version=0.11.0
-build=26
-url=https://raw.githubusercontent.com/dennisrolea/lightroom-batch-remove-releases/main/BatchRemove-0.11.0.zip
-sha256=c318a9fa4ea5f697e01a4125b01f82524793e6804e1121c483d5c755ab1e3abb
+version=0.12.0
+build=27
+url=https://raw.githubusercontent.com/dennisrolea/lightroom-batch-remove-releases/main/BatchRemove-0.12.0.zip
+sha256=e3b8ad79bb1104fd4d9c3d8ba1349877d4c5596691ef490083bb3178d952baf6
 minLightroom=15.6
-notes=Dismiss Selected or Dismiss All in the expanded window to stop retrying failed photos. Photos and edits stay intact. The Failure Log keeps the original reason for each dismissal.
+notes=A narrower toolbar with icons and tooltips, queue preflight, Process Selected, Undo Dismiss and pause/resume. Adds compact progress, merge sensitivity, presets, batch statistics and optional completion reports and review collection. Touching only remains the default.
