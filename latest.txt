@@ -1,6 +1,6 @@
-version=0.12.1
-build=28
-url=https://raw.githubusercontent.com/dennisrolea/lightroom-batch-remove-releases/main/BatchRemove-0.12.1.zip
-sha256=76709d769f9ae25faa13473546c9899253b31e335ceb3622d6afe693434c270d
+version=0.12.2
+build=29
+url=https://raw.githubusercontent.com/dennisrolea/lightroom-batch-remove-releases/main/BatchRemove-0.12.2.zip
+sha256=3bff0ec91ca1c9f1b5ee3c615888c9daff504d24e8691837846f7e25a2b65217
 minLightroom=15.6
-notes=Clear text labels for Review, History, Failure Log and Settings on one row. Compact is at the bottom left. Expand, marking, processing, pause and resume controls now use text labels too. Queue and processing behavior is unchanged.
+notes=Click Review once to open the whole processed batch in Develop. Use the left and right arrow keys to browse. History opens groups in Develop, with Compare available when preview pairs are saved for this session.
