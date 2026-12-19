@@ -1,6 +1,6 @@
-version=0.12.0
-build=27
-url=https://raw.githubusercontent.com/dennisrolea/lightroom-batch-remove-releases/main/BatchRemove-0.12.0.zip
-sha256=e3b8ad79bb1104fd4d9c3d8ba1349877d4c5596691ef490083bb3178d952baf6
+version=0.12.1
+build=28
+url=https://raw.githubusercontent.com/dennisrolea/lightroom-batch-remove-releases/main/BatchRemove-0.12.1.zip
+sha256=76709d769f9ae25faa13473546c9899253b31e335ceb3622d6afe693434c270d
 minLightroom=15.6
-notes=A narrower toolbar with icons and tooltips, queue preflight, Process Selected, Undo Dismiss and pause/resume. Adds compact progress, merge sensitivity, presets, batch statistics and optional completion reports and review collection. Touching only remains the default.
+notes=Clear text labels for Review, History, Failure Log and Settings on one row. Compact is at the bottom left. Expand, marking, processing, pause and resume controls now use text labels too. Queue and processing behavior is unchanged.
