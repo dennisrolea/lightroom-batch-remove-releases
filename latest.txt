@@ -1,6 +1,6 @@
-version=0.7.7
-build=19
-url=https://raw.githubusercontent.com/dennisrolea/lightroom-batch-remove-releases/main/BatchRemove-0.7.7.zip
-sha256=2300f71f886747b6b73703da096344be15ede44fb6aeb9bbbac6a6d0158c4c64
+version=0.10.0
+build=25
+url=https://raw.githubusercontent.com/dennisrolea/lightroom-batch-remove-releases/main/BatchRemove-0.10.0.zip
+sha256=86f2ed3f2cb84e5fac2543e4c7db73071e15ee52605f339ceda3ae08ea287e93
 minLightroom=15.6
-notes=See which photos failed and why, retry only those photos and review past issues in Failure Log. The redesigned window shows the last completed batch.
+notes=Compact mode and a live count of estimated removals. Touching Clone and Heal strokes now merge by default on eligible photos. Includes before-and-after review, batch history, selective retries and safer recovery after interruptions.
