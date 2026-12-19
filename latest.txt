@@ -1,6 +1,6 @@
-version=0.7.5
-build=15
-url=https://raw.githubusercontent.com/dennisrolea/lightroom-batch-remove-releases/main/BatchRemove-0.7.5.zip
-sha256=5e70117f1ac38c66344a72dd9d1d5c2997d243152d12f4d76b486bec0f1f6ffd
+version=0.7.7
+build=19
+url=https://raw.githubusercontent.com/dennisrolea/lightroom-batch-remove-releases/main/BatchRemove-0.7.7.zip
+sha256=2300f71f886747b6b73703da096344be15ede44fb6aeb9bbbac6a6d0158c4c64
 minLightroom=15.6
-notes=Fixes leftover text in the Batch Remove window after a run.
+notes=See which photos failed and why, retry only those photos and review past issues in Failure Log. The redesigned window shows the last completed batch.
