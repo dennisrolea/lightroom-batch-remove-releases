@@ -1,6 +1,6 @@
-version=0.7.3
-build=13
-url=https://raw.githubusercontent.com/dennisrolea/lightroom-batch-remove-releases/main/BatchRemove-0.7.3.zip
-sha256=f1e2a5209e2b6c10731f1d0e161bbed276db4f5fff93118c5672c013063c3e98
+version=0.7.4
+build=14
+url=https://raw.githubusercontent.com/dennisrolea/lightroom-batch-remove-releases/main/BatchRemove-0.7.4.zip
+sha256=abc2244c85b90db753fbb59bab810c91ff8432eca3c2379a7e0ab8493bb4b973
 minLightroom=15.6
-notes=The Batch Remove window gets proper margins and a more compact queue list.
+notes=Shorter status in the activity bar, Show Window brings the window to the front, and small window fixes.
